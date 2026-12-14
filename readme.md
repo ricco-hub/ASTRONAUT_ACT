@@ -46,12 +46,16 @@ The `lookup.md` file describes how to use the `ast_ftns.py` script to look for m
 
 ## Citation
 
-Please cite the following paper if you use `ASTRONAUT` in your work: [Venterea, R. C., Orlowski-Scherer, J., Battaglia, N., et al. 2025](https://arxiv.org/pdf/2508.18300).
+Please cite the following paper if you use `ASTRONAUT` in your work: [Venterea, R. C., Orlowski-Scherer, J., Battaglia, N., et al. 2026](https://iopscience.iop.org/article/10.3847/1538-4365/aebb24/meta).
 ```
-@article{venterea2025atacama,
-  title={The Atacama Cosmology Telescope: Release of A databaSe of millimeTeR ObservatioNs of Asteroids Using acT (ASTRONAUT)},
-  author={Venterea, Ricco C and Orlowski-Scherer, John and Battaglia, Nicholas and Naess, Sigurd and Choi, Steve K and Foster, Allen and Golec, Joseph and Patridge, Bruce and Sif{\'o}n, Crist{\'o}bal},
-  journal={arXiv preprint arXiv:2508.18300},
-  year={2025}
+@article{venterea2026atacama,
+  title={The Atacama Cosmology Telescope: Release of a Database of Millimeter Observations of Asteroids Using ACT (ASTRONAUT)},
+  author={Venterea, Ricco C and Orlowski-Scherer, John and Battaglia, Nicholas and Naess, Sigurd and Choi, Steve K and Foster, Allen and Golec, Joseph and McMahon, Jeffrey J and Partridge, Bruce and Sif{\'o}n, Crist{\'o}bal and others},
+  journal={The Astrophysical Journal Supplement Series},
+  volume={287},
+  number={2},
+  pages={82},
+  year={2026},
+  publisher={The American Astronomical Society}
 }
 ```
